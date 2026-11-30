@@ -1,28 +1,64 @@
-### Hi there 👋, I'm Gagan!
+<div align="center">
 
-I'm a **Computer Science & Engineering Student** at **MIT Manipal** (Class of 2029).
-I am currently building my foundation in programming and solving problems with code.
+# Gagan Ganesh Devadiga
 
----
+**Computer Science Undergraduate · Software Developer · Problem Solver**
 
-### 🛠️ Languages & Tools
-<p align="left">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gagan-ganesh-devadiga-757316389)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gagang2109)
 
-### 🔭 What I'm Working On
-- **C Programming:** Completed the *Problem Solving using Computers* course (Sem 1). 💻
-- **Python:** Currently crushing the *100 Days of Code* challenge. 🐍
-- **C++:** Preparing for Object-Oriented Programming (OOP). ⚙️
+</div>
 
----
+## About Me
 
-### 📈 My GitHub Stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=gagang2109&show_icons=true&theme=radical" alt="Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gagang2109&layout=compact&theme=radical" alt="Languages" />
-</p>
+Computer Science and Engineering undergraduate at **Manipal Institute of Technology**, with a strong interest in systems, developer tools, and building practical software.
+
+- Exploring **C, C++, Java, Python, JavaScript, and TypeScript**
+- Building projects that combine strong fundamentals with useful user experiences
+- Practicing data structures and algorithms through LeetCode
+- Open to learning, collaboration, and internship opportunities
+
+## Featured Project
+
+### [Memlens](https://github.com/gagang2109/Memlens)
+
+A client-side teaching debugger for a C subset that makes program execution easier to understand through reversible execution and simulated memory visualization.
+
+- Live demo: [memlensc.vercel.app](https://memlensc.vercel.app/)
+- Focus: debugger tooling, C execution visualization, and developer education
+- Stack: TypeScript, JavaScript, HTML, and CSS
+
+## More Work
+
+- [LeetCode Solutions](https://github.com/gagang2109/Leetcode-solutions) — A growing collection of LeetCode solutions in C
+- [plugin_proxy](https://github.com/gagang2109/plugin_proxy) — JavaScript project for experimenting with proxy-based functionality
+
+## Technical Skills
+
+<div align="center">
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+</div>
+
+## GitHub Activity
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=gagang2109&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gagang2109&layout=compact&theme=transparent&hide_border=true" alt="Top languages" />
+
+</div>
+
+<div align="center">
+
+**Thanks for visiting my profile.**  
+Feel free to explore my repositories or connect with me on [LinkedIn](https://www.linkedin.com/in/gagan-ganesh-devadiga-757316389).
+
+</div>
