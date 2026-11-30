@@ -2,42 +2,54 @@
 
 # Gagan Ganesh Devadiga
 
-**Computer Science Undergraduate · Software Developer · Problem Solver**
+### Computer Science Undergraduate · Software Developer · Problem Solver
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gagan-ganesh-devadiga-757316389)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gagang2109)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gagan-ganesh-devadiga-757316389)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gagang2109)
 
 </div>
 
-## About Me
+## About
 
-Computer Science and Engineering undergraduate at **Manipal Institute of Technology**, with a strong interest in systems, developer tools, and building practical software.
+I am a Computer Science and Engineering undergraduate at **Manipal Institute of Technology**, focused on understanding how software works from low-level fundamentals to practical applications.
 
-- Exploring **C, C++, Java, Python, JavaScript, and TypeScript**
-- Building projects that combine strong fundamentals with useful user experiences
-- Practicing data structures and algorithms through LeetCode
-- Open to learning, collaboration, and internship opportunities
+I enjoy building developer tools, exploring systems and algorithms, and turning classroom concepts into working projects.
+
+## Current Focus
+
+- Strengthening core skills in C, C++, Java, Python, and TypeScript
+- Studying data structures and algorithms through consistent LeetCode practice
+- Building interactive tools that improve how people learn programming
+- Applying computer science fundamentals through hands-on projects
 
 ## Featured Project
 
-### [Memlens](https://github.com/gagang2109/Memlens)
+<table>
+<tr>
+<td width="150" align="center">
+  <b>Memlens</b>
+</td>
+<td>
+  A client-side C debugger that visualizes program execution and simulated memory through reversible stepping.
+  <br><br>
+  <a href="https://github.com/gagang2109/Memlens"><b>Repository</b></a> · <a href="https://memlensc.vercel.app/"><b>Live Demo</b></a>
+</td>
+</tr>
+</table>
 
-A client-side teaching debugger for a C subset that makes program execution easier to understand through reversible execution and simulated memory visualization.
+## Selected Work
 
-- Live demo: [memlensc.vercel.app](https://memlensc.vercel.app/)
-- Focus: debugger tooling, C execution visualization, and developer education
-- Stack: TypeScript, JavaScript, HTML, and CSS
+| Project | Description |
+| :--- | :--- |
+| [Memlens](https://github.com/gagang2109/Memlens) | Interactive C debugger with reversible execution and memory visualization |
+| [LeetCode Solutions](https://github.com/gagang2109/Leetcode-solutions) | Data structures and algorithms solutions written in C |
+| [plugin_proxy](https://github.com/gagang2109/plugin_proxy) | JavaScript experiment exploring proxy-based functionality |
 
-## More Work
-
-- [LeetCode Solutions](https://github.com/gagang2109/Leetcode-solutions) — A growing collection of LeetCode solutions in C
-- [plugin_proxy](https://github.com/gagang2109/plugin_proxy) — JavaScript project for experimenting with proxy-based functionality
-
-## Technical Skills
+## Tech Stack
 
 <div align="center">
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -58,7 +70,8 @@ A client-side teaching debugger for a C subset that makes program execution easi
 
 <div align="center">
 
-**Thanks for visiting my profile.**  
-Feel free to explore my repositories or connect with me on [LinkedIn](https://www.linkedin.com/in/gagan-ganesh-devadiga-757316389).
+### Let’s build and learn together
+
+Open to internships, collaborations, and projects where I can contribute, learn, and grow.
 
 </div>
